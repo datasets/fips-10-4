@@ -1,7 +1,7 @@
 {
   "name": "fips-10-4",
   "title": "FIPS 10-4 region codes",
-  "description": "Legacy FIPS 10-4 codes for countries and administrative regions, with a sourced correction for Bulgaria\u2019s Razgrad province.",
+  "description": "Legacy FIPS 10-4 codes for countries and their principal administrative divisions.",
   "resources": [
     {
       "encoding": "utf-8",
