@@ -10,7 +10,7 @@ on:
   pull_request:
     branches:
       - main
-  workflow_dispatch: 
+  workflow_dispatch:
 
 jobs:
   build:
@@ -27,13 +27,19 @@ jobs:
       with:
         python-version: '3.12'
 
-    - name: Install dependencies
-      run: |
-        pip install -r scripts/requirements.txt
+    - name: Test targeted source correction
+      run: python -m unittest discover -s scripts
 
     - name: Run fips-10-4 Update Script
       run: |
         python scripts/process.py
+
+    - name: Validate schema and values
+      run: |
+        curl --fail --silent --show-error --location https://raw.githubusercontent.com/datasets/datapressr/main/skills/validate/scripts/validate-datapackage.mjs -o /tmp/validate-datapackage.mjs
+        node /tmp/validate-datapackage.mjs .
+
+    - uses: datasets/datapressr/.github/actions/data-gate@main
 
     - name: Configure Git
       run: |

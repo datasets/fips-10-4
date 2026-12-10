@@ -1,25 +1,29 @@
 #!/usr/bin/env python3
-import requests
+import urllib.request
+from pathlib import Path
+import os
 import csv
 
 SOURCE_URL = 'http://efele.net/maps/fips-10/data/fips-414.txt'
 
 
 def retrieve(source_url):
-    with open('archive/data.txt', "wb") as file:
-        response = requests.get(source_url)
-        file.write(response.content)
+    request = urllib.request.Request(source_url, headers={
+        'User-Agent': 'datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)'})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        body = response.read()
+    if not body.startswith(b'AA00_') or b'BU52_' not in body:
+        raise ValueError('Source is not the expected FIPS 10-4 table')
+    temporary = Path('archive/data.txt.tmp')
+    temporary.write_bytes(body)
+    os.replace(temporary, 'archive/data.txt')
 
 def parse():
     def clean(text):
         return text.strip('_').replace('_', ' ').replace(',', '')
 
-    destination = open('data/data.csv', 'w', encoding='utf-8', newline='')
-    writer = csv.writer(destination)
-    writer.writerow(['region_code', 'region_division', 'region_name'])
-
-    source = open('archive/data.txt', encoding='utf-8')
-    for line in source:
+    rows = []
+    for line in Path('archive/data.txt').read_text(encoding='utf-8').splitlines():
         line = line.rstrip().strip('_').replace('414', '')
         try:
             code, division, name = line.split('___')
@@ -30,10 +34,20 @@ def parse():
                 code, *division, name = line.split('_')
                 division = '_'.join(division)
 
-        writer.writerow([code, clean(division), clean(name)])
+        division, name = clean(division), clean(name)
+        # Upstream typo: USGS FIPS lookup identifies BU52 as Razgrad, BU53 as Ruse.
+        # https://www.pwrc.usgs.gov/BBL/Bander_Portal/login/country_codes.php?country_code=BU
+        if code == 'BU52':
+            if division != 'province oblast' or name not in {'Ruse', 'Razgrad'}:
+                raise ValueError(f'BU52 source changed; review correction: {division!r}, {name!r}')
+            name = 'Razgrad'
+        rows.append([code, division, name])
 
-    source.close()
-    destination.close()
+    with open('data/data.csv.tmp', 'w', encoding='utf-8', newline='') as destination:
+        writer = csv.writer(destination)
+        writer.writerow(['region_code', 'region_division', 'region_name'])
+        writer.writerows(rows)
+    os.replace('data/data.csv.tmp', 'data/data.csv')
 
 if __name__ == "__main__":
     retrieve(SOURCE_URL)

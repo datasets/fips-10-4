@@ -2,6 +2,8 @@
 
 List of FIPS (Federal Information Processing Standards) region codes.
 
+FIPS 10-4 is a legacy standard, [withdrawn by NIST in 2008](https://www.govinfo.gov/content/pkg/FR-2008-09-02/html/E8-20138.htm). This package preserves its historical codes; the monthly refresh checks the source mirror and does not make these current administrative codes.
+
 ## Data
 
 FIPS publication 10-4: COUNTRIES, DEPENDENCIES, AREAS OF SPECIAL SOVEREIGNTY, AND THEIR PRINCIPAL ADMINISTRATIVE DIVISIONS
@@ -25,13 +27,17 @@ AC03,parish,Saint George
 * `region_division` - division name for the given country
 * `region_name` - name of the region
  
+### Documented correction
+
+`BU52` is Razgrad province, Bulgaria; `BU53` is Ruse. The source mirror labels both Ruse. The build corrects only the known `BU52` typo, using the [USGS Bird Banding Laboratory FIPS lookup for Bulgaria](https://www.pwrc.usgs.gov/BBL/Bander_Portal/login/country_codes.php?country_code=BU), checked on 10 December 2026: state code `52` is Razgrad (`BG-17`) and `53` is Ruse (`BG-18`). The raw mirror text in `archive/data.txt` is kept unchanged. An unexpected future name or division for `BU52` stops the build for review.
+
 ## Preparation
  
 If you want to update this data, you will need git and python3 installed to run processing script.
 
 ``` bash
-pip install -r scripts/requirements.txt
 python3 scripts/process.py
+python3 -m unittest discover -s scripts
 ```
 
 ## Automation

@@ -1,7 +1,7 @@
 {
   "name": "fips-10-4",
-  "title": "fips 10-4",
-  "description": "Region codes of countries, dependencies, areas of special sovereignty, and their principal administrative divisions",
+  "title": "FIPS 10-4 region codes",
+  "description": "Legacy FIPS 10-4 codes for countries and administrative regions, with a sourced correction for Bulgaria\u2019s Razgrad province.",
   "resources": [
     {
       "encoding": "utf-8",
@@ -15,19 +15,29 @@
           {
             "name": "region_code",
             "type": "string",
-            "description": "FIPS 10-4 code"
+            "description": "FIPS 10-4 code",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "region_division",
             "type": "string",
-            "description": "division name for the given country"
+            "description": "division name for the given country",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "region_name",
             "type": "string",
-            "description": "name of the region"
+            "description": "name of the region",
+            "constraints": {
+              "required": true
+            }
           }
-        ]
+        ],
+        "primaryKey": "region_code"
       }
     }
   ],
@@ -41,5 +51,20 @@
   "collection": "reference-data",
   "has_solutions": [
     "global-country-region-reference-data"
-  ]
+  ],
+  "status": "monitored",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml",
+    "gate": {
+      "resources": {
+        "data": {
+          "minRows": 4000,
+          "key": "region_code",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  }
 }
