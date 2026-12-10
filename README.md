@@ -45,6 +45,10 @@ Up-to-date (auto-updates every month) fips-10-4 dataset could be found on the da
 
 ## License
 
+The maintainers dedicate their factual-code compilation under [PDDL 1.0](https://opendatacommons.org/licenses/pddl/1-0/). This is the compilation’s licence, not a claim that the source publisher licensed every underlying file under PDDL. The material consists of factual government identifiers and region names; the USGS correction is a government factual lookup.
+
+The [source mirror](http://efele.net/maps/fips-10/) carries Eric Muller’s waiver below, which applies to his page and explicitly leaves any third-party rights unaffected. We preserve that qualification and do not infer a licence for unrelated source material. The raw mirror text is retained unchanged. [Correction evidence](docs/bu52-correction.md) records the primary-source excerpt and access limitations.
+
 Author:
 eric.muller at efele.net
 

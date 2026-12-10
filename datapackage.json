@@ -46,6 +46,11 @@
       "name": "countries, dependencies, areas of special sovereignty, and their principal administrative divisions",
       "title": "Federal Information Processing Standards (FIPS 10-4 Codes and history)",
       "path": "http://efele.net/maps/fips-10/data/fips-414.txt"
+    },
+    {
+      "name": "USGS Bird Banding Laboratory Bulgaria lookup",
+      "title": "Primary-source verification of correction: FIPS 52 Razgrad and 53 Ruse",
+      "path": "https://www.pwrc.usgs.gov/BBL/Bander_Portal/login/country_codes.php?country_code=BU"
     }
   ],
   "collection": "reference-data",
@@ -66,5 +71,12 @@
         }
       }
     }
-  }
+  },
+  "licenses": [
+    {
+      "name": "PDDL-1.0",
+      "title": "Public Domain Dedication and License v1.0 (maintainers\u2019 compilation)",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/"
+    }
+  ]
 }
