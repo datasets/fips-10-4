@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/fips-10-4"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-List of FIPS (Federal Information Processing Standards) region codes.
+Britain has more divisions in this old US code list than any other country: 229, ahead of Slovenia with 193 and the Philippines with 134. FIPS 10-4 gave two-letter codes to 269 countries and territories and four-character codes to about 3,900 of their divisions; the US government withdrew it in 2008.
 
 FIPS 10-4 is a legacy standard, [withdrawn by NIST in 2008](https://www.govinfo.gov/content/pkg/FR-2008-09-02/html/E8-20138.htm). This package preserves its historical codes; the monthly refresh checks the source mirror and does not make these current administrative codes.
 

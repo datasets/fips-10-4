@@ -1,7 +1,7 @@
 {
   "name": "fips-10-4",
-  "title": "FIPS 10-4 region codes",
-  "description": "Legacy FIPS 10-4 codes for countries and their principal administrative divisions.",
+  "title": "US Government Country and Region Codes (FIPS 10-4)",
+  "description": "Britain has more divisions in this old US code list than any other country: 229, ahead of Slovenia with 193 and the Philippines with 134. FIPS 10-4 gave two-letter codes to 269 countries and territories and four-character codes to about 3,900 of their divisions; the US government withdrew it in 2008.",
   "resources": [
     {
       "encoding": "utf-8",
@@ -75,8 +75,112 @@
   "licenses": [
     {
       "name": "PDDL-1.0",
-      "title": "Public Domain Dedication and License v1.0 (maintainers\u2019 compilation)",
+      "title": "Public Domain Dedication and License v1.0 (maintainers’ compilation)",
       "path": "https://opendatacommons.org/licenses/pddl/1-0/"
+    }
+  ],
+  "views": [
+    {
+      "name": "divisions-by-country",
+      "title": "Britain had more divisions in FIPS 10-4 than any other country",
+      "description": "Number of first-level divisions coded for each country, top 15.",
+      "resources": [
+        "data"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "substring(datum.region_code,0,2)",
+            "as": "cc"
+          },
+          {
+            "calculate": "datum.region_division == 'country' ? 1 : 0",
+            "as": "is_country"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "argmax",
+                "field": "is_country",
+                "as": "top"
+              },
+              {
+                "op": "sum",
+                "field": "is_country",
+                "as": "n_country"
+              },
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "cc"
+            ]
+          },
+          {
+            "calculate": "datum.top.region_name",
+            "as": "country"
+          },
+          {
+            "calculate": "datum.n - datum.n_country",
+            "as": "divisions"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "divisions",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 15"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "country",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "divisions",
+            "type": "quantitative",
+            "axis": {
+              "title": "Divisions with a FIPS code"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "country",
+              "type": "nominal",
+              "title": "Country"
+            },
+            {
+              "field": "divisions",
+              "type": "quantitative",
+              "title": "Divisions"
+            }
+          ]
+        }
+      }
     }
   ]
 }
