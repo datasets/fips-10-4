@@ -24,8 +24,8 @@ AC03,parish,Saint George
 ```
 
 * `region_code` - FIPS 10-4 code
-* `region_division` - division name for the given country
-* `region_name` - name of the region
+* `region_division` - kind of division: the English word, then the local one where the standard gives it, for example `province velayat`
+* `region_name` - name of the region. An English or alternative spelling that the standard also lists follows in brackets, for example `Nord (North)`. Until December 2026, 85 of these were run together (`Nord North`), and commas inside names were lost.
  
 ### Documented correction
 

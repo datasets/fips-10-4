@@ -3,6 +3,7 @@ import urllib.request
 from pathlib import Path
 import os
 import csv
+import re
 
 SOURCE_URL = 'http://efele.net/maps/fips-10/data/fips-414.txt'
 
@@ -19,22 +20,20 @@ def retrieve(source_url):
     os.replace(temporary, 'archive/data.txt')
 
 def parse():
-    def clean(text):
-        return text.strip('_').replace('_', ' ').replace(',', '')
+    # code_first_last_type_localtypes..._name_translation_alternative: each code has one
+    # official name, sometimes followed by an English or an older spelling.
+    pattern = re.compile(r'^(\w{4})_414_414_([^_]*)_([^_]*)_([^_]*)_([^_]*)_([^_]+)_([^_]*)_([^_]*)$')
 
     rows = []
     for line in Path('archive/data.txt').read_text(encoding='utf-8').splitlines():
-        line = line.rstrip().strip('_').replace('414', '')
-        try:
-            code, division, name = line.split('___')
-        except ValueError:
-            try:
-                code, division, name = line.split('__')
-            except ValueError:
-                code, *division, name = line.split('_')
-                division = '_'.join(division)
-
-        division, name = clean(division), clean(name)
+        match = pattern.match(line.rstrip())
+        if not match:
+            raise ValueError(f'Unexpected line in the source: {line!r}')
+        code, *types, name, english, alternative = match.groups()
+        division = ' '.join(t for t in types if t).replace(',', '')
+        others = [n for n in dict.fromkeys([english, alternative]) if n and n != name]
+        if others:
+            name = f"{name} ({'; '.join(others)})"
         # Upstream typo: USGS FIPS lookup identifies BU52 as Razgrad, BU53 as Ruse.
         # https://www.pwrc.usgs.gov/BBL/Bander_Portal/login/country_codes.php?country_code=BU
         if code == 'BU52':

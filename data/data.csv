@@ -25,19 +25,19 @@ AF05,province velayat,Bamian
 AF06,province velayat,Farah
 AF07,province velayat,Faryab
 AF08,province velayat,Ghazni
-AF09,province velayat,Ghowr  Ghor
+AF09,province velayat,Ghowr (Ghor)
 AF10,province velayat,Helmand
 AF11,province velayat,Herat
 AF13,province velayat,Kabol
 AF14,province velayat,Kapisa
-AF17,province velayat,Lowgar  Logar
+AF17,province velayat,Lowgar (Logar)
 AF18,province velayat,Nangarhar
-AF19,province velayat,Nimruz  Chakhansur
-AF23,province velayat,Kandahar  Kandahar
-AF24,province velayat,Kondoz  Kunduz
+AF19,province velayat,Nimruz (Chakhansur)
+AF23,province velayat,Kandahar
+AF24,province velayat,Kondoz (Kunduz)
 AF26,province velayat,Takhar
-AF27,province velayat,Vardak  Warkak
-AF28,province velayat,Zabol  Zabul
+AF27,province velayat,Vardak (Warkak)
+AF28,province velayat,Zabol (Zabul)
 AF29,province velayat,Paktika
 AF30,province velayat,Balkh
 AF31,province velayat,Jowzjan
@@ -48,8 +48,8 @@ AF35,province velayat,Laghmān
 AF36,province velayat,Paktīā
 AF37,province velayat,Khowst
 AF38,province velayat,Nūrestān
-AF39,province velayat,Orūzgān  Uruzgan
-AF40,province velayat,Parvān  Parwan
+AF39,province velayat,Orūzgān (Uruzgan)
+AF40,province velayat,Parvān (Parwan)
 AF41,province velayat,Dāykondī
 AF42,province velayat,Panjshīr
 AG00,country,ALGERIA
@@ -249,7 +249,7 @@ AR19,province provincia,San Luis
 AR20,province provincia,Santa Cruz
 AR21,province provincia,Santa Fe
 AR22,province provincia,Santiago del Estero
-AR23,province provincia,Tierra del Fuego Antártida e Islas del Atlántico Sur
+AR23,province provincia,"Tierra del Fuego, Antártida e Islas del Atlántico Sur"
 AR24,province provincia,Tucuman
 AS00,country,AUSTRALIA
 AS01,territory,Australian Capital Territory
@@ -337,7 +337,7 @@ BE09,province province provincie,West-Vlaanderen
 BE10,province province provincie,Brabant Wallon
 BE11,province province provincie,Brussels Hoofdstedelijk Gewest/Région de Bruxelles-Capitale
 BE12,province province provincie,Vlamms-Brabant
-BF00,country,BAHAMAS THE
+BF00,country,"BAHAMAS, THE"
 BF05,district,Bimini
 BF06,district,Cat Island
 BF10,district,Exuma
@@ -641,36 +641,36 @@ CG10,province province,Maniema
 CG11,province province,Nord-Kivu
 CG12,province province,Sud-Kivu
 CH00,country,CHINA
-CH01,province sheng,Anhui  Anhwei
-CH02,province sheng,Zhejiang  Chekiang
-CH03,province sheng,Jiangxi  Kiangsi
-CH04,province sheng,Jiangsu  Kiangsu
-CH05,province sheng,Jilin  Kirin
-CH06,province sheng,Qinghai  Tsinghai
-CH07,province sheng,Fujian  Fukien
-CH08,province sheng,Heilongjiang  Heilungkiang
-CH09,province sheng,Henan  Honan
-CH10,province sheng,Hebei  Hopeh
+CH01,province sheng,Anhui (Anhwei)
+CH02,province sheng,Zhejiang (Chekiang)
+CH03,province sheng,Jiangxi (Kiangsi)
+CH04,province sheng,Jiangsu (Kiangsu)
+CH05,province sheng,Jilin (Kirin)
+CH06,province sheng,Qinghai (Tsinghai)
+CH07,province sheng,Fujian (Fukien)
+CH08,province sheng,Heilongjiang (Heilungkiang)
+CH09,province sheng,Henan (Honan)
+CH10,province sheng,Hebei (Hopeh)
 CH11,province sheng,Hunan
-CH12,province sheng,Hubei  Hupeh
-CH13,autonomous region zizhiqu,Xinjiang  Sinkiang
-CH14,autonomous region zizhiqu,Xizang Tibet
-CH15,province sheng,Gansu  Kansu
-CH16,autonomous region zizhiqu,Guangxi  Kwangsi
-CH18,province sheng,Guizhou  Kweichow
+CH12,province sheng,Hubei (Hupeh)
+CH13,autonomous region zizhiqu,Xinjiang (Sinkiang)
+CH14,autonomous region zizhiqu,Xizang (Tibet)
+CH15,province sheng,Gansu (Kansu)
+CH16,autonomous region zizhiqu,Guangxi (Kwangsi)
+CH18,province sheng,Guizhou (Kweichow)
 CH19,province sheng,Liaoning
-CH20,autonomous region zizhiqu,Nei Mongol Inner Mongolia
-CH21,autonomous region zizhiqu,Ningxia Ningxia
-CH22,municipality shi,Beijing  Peking
+CH20,autonomous region zizhiqu,Nei Mongol (Inner Mongolia)
+CH21,autonomous region zizhiqu,Ningxia
+CH22,municipality shi,Beijing (Peking)
 CH23,municipality shi,Shanghai
-CH24,province sheng,Shanxi  Shansi
-CH25,province sheng,Shandong  Shantung
-CH26,province sheng,Shaanxi  Shensi
+CH24,province sheng,Shanxi (Shansi)
+CH25,province sheng,Shandong (Shantung)
+CH26,province sheng,Shaanxi (Shensi)
 CH28,municipality shi,Tianjin
 CH29,province sheng,Yunnan
-CH30,province sheng,Guangdong  Kwangtung
+CH30,province sheng,Guangdong (Kwangtung)
 CH31,province sheng,Hainan
-CH32,province sheng,Sichuan  Szechwan
+CH32,province sheng,Sichuan (Szechwan)
 CH33,province sheng,Chongqing
 CI00,country,CHILE
 CI01,region region,Valparaiso
@@ -699,16 +699,16 @@ CJ07,district,West End
 CJ08,district,Western
 CK00,country,COCOS (KEELING) ISLANDS
 CM00,country,CAMEROON
-CM04,province,Est East
+CM04,province,Est (East)
 CM05,province,Littoral
-CM07,province,Nord-Ouest North-west
-CM08,province,Ouest West
-CM09,province,Sud-Ouest South-west
+CM07,province,Nord-Ouest (North-west)
+CM08,province,Ouest (West)
+CM09,province,Sud-Ouest (South-west)
 CM10,province,Adamaoua
 CM11,province,Centre
-CM12,province,Extreme-Nord Far North
-CM13,province,Nord North
-CM14,province,Sud South
+CM12,province,Extreme-Nord (Far North)
+CM13,province,Nord (North)
+CM14,province,Sud (South)
 CN00,country,COMOROS
 CN01,island,Anjouan
 CN02,island,Grande Comore
@@ -766,7 +766,7 @@ CT05,prefecture prefecture,Haut-Mbomou
 CT06,prefecture prefecture,Kémo
 CT07,prefecture prefecture,Lobaye
 CT08,prefecture prefecture,Mbomou
-CT09,prefecture prefecture,Nana-Mambere  Nana-Nambere
+CT09,prefecture prefecture,Nana-Mambere (Nana-Nambere)
 CT11,prefecture prefecture,Ouaka
 CT12,prefecture prefecture,Ouham
 CT13,prefecture prefecture,Ouham-Pende
@@ -1073,7 +1073,7 @@ FRB8,region region,Provence-Alpes-Cote d'Azur
 FRB9,region region,Rhone-Alpes
 FRC1,region region,Alsace
 FS00,country,FRENCH SOUTHERN AND ANTARCTIC LANDS
-GA00,country,GAMBIA THE
+GA00,country,"GAMBIA, THE"
 GA01,city,Banjul
 GA02,division,Lower River
 GA03,division,Central River
@@ -1181,7 +1181,7 @@ GL02,municipality,Ostgronland
 GL03,municipality,Vestgronland
 GM00,country,GERMANY
 GM01,state land,Baden-Wurttemberg
-GM02,state land,Bayern  Bavaria
+GM02,state land,Bayern (Bavaria)
 GM03,state land,Bremen
 GM04,state land,Hamburg
 GM05,state land,Hessen
@@ -1430,14 +1430,14 @@ IC43,region,Suðurnes
 IC44,region,Vestfirðir
 IC45,region,Vesturland
 ID00,country,INDONESIA
-ID01,special region daerah istimewa,Aceh  Atjeh
+ID01,special region daerah istimewa,Aceh (Atjeh)
 ID02,province propinsi,Bali
 ID03,province propinsi,Bengkulu
-ID04,special district daerah khusus ibukota,Jakarta Raya  Djakarta Raya
-ID05,province propinsi,Jambi  Djambi
-ID07,province propinsi,Jawa Tengah  Djawa Tengah
-ID08,province propinsi,Jawa Timur  Djawa Timur
-ID10,special region daerah istimewa,Yogyakarta  Jogjakarta
+ID04,special district daerah khusus ibukota,Jakarta Raya (Djakarta Raya)
+ID05,province propinsi,Jambi (Djambi)
+ID07,province propinsi,Jawa Tengah (Djawa Tengah)
+ID08,province propinsi,Jawa Timur (Djawa Timur)
+ID10,special region daerah istimewa,Yogyakarta (Jogjakarta)
 ID11,province propinsi,Kalimantan Barat
 ID12,province propinsi,Kalimantan Selatan
 ID13,province propinsi,Kalimantan Tengah
@@ -1451,7 +1451,7 @@ ID24,province propinsi,Sumatera Barat
 ID26,province propinsi,Sumatera Utara
 ID28,province propinsi,Maluku
 ID29,province propinsi,Maluku Utara
-ID30,province propinsi,Jawa Barat  Djawa Barat
+ID30,province propinsi,Jawa Barat (Djawa Barat)
 ID31,province propinsi,Sulawesi Utara
 ID32,province propinsi,Sumatera Selatan
 ID33,province propinsi,Banten
@@ -1475,7 +1475,7 @@ IN10,state,Haryana
 IN11,state,Himachal Pradesh
 IN12,state,Jammu and Kashmir
 IN13,state,Kerala
-IN14,union territory,Lakshadweep  Laccadive Minacoy and Amindivi Islands
+IN14,union territory,"Lakshadweep (Laccadive, Minacoy, and Amindivi Islands)"
 IN16,state,Maharashtra
 IN17,state,Manipur
 IN18,state,Meghalaya
@@ -1485,7 +1485,7 @@ IN21,state,Orissa
 IN22,union territory,Puducherry
 IN23,state,Punjab
 IN24,state,Rajasthan
-IN25,state,Tamil Nadu  Madras
+IN25,state,Tamil Nadu (Madras)
 IN26,state,Tripura
 IN28,state,West Bengal
 IN29,state,Sikkim
@@ -1533,12 +1533,12 @@ IR41,province ostan,Khorāsān-e Janūbī
 IR42,province ostan,Khorāsān-e Razavī
 IR43,province ostan,Khorāsān-e Shemālī
 IS00,country,ISRAEL
-IS01,district mehoz,HaDarom Southern
-IS02,district mehoz,HaMerkaz Central
-IS03,district mehoz,HaZafon Northern
-IS04,district mehoz,Hefa Haifa
+IS01,district mehoz,HaDarom (Southern)
+IS02,district mehoz,HaMerkaz (Central)
+IS03,district mehoz,HaZafon (Northern)
+IS04,district mehoz,Hefa (Haifa)
 IS05,district mehoz,Tel Aviv
-IS06,district mehoz,Yerushalayim Jerusalem
+IS06,district mehoz,Yerushalayim (Jerusalem)
 IT00,country,ITALY
 IT01,region regione,Abruzzi
 IT02,region regione,Basilicata
@@ -1593,7 +1593,7 @@ IZ09,province muhafazah,Dhi Qar
 IZ10,province muhafazah,Diyala
 IZ11,province muhafazah,Arbil
 IZ12,province muhafazah,Karbala'
-IZ13,province muhafazah,At Ta'mim  Kirkuk
+IZ13,province muhafazah,At Ta'mim (Kirkuk)
 IZ14,province muhafazah,Maysan
 IZ15,province muhafazah,Ninawa
 IZ16,province muhafazah,Wasit
@@ -1697,7 +1697,7 @@ KG06,oblast oblasty,Talas
 KG07,oblast oblasty,Ysyk-Köl
 KG08,oblast oblasty,Osh
 KG09,oblast oblasty,Batken
-KN00,country,KOREA DEMOCRATIC PEOPLE'S REPUBLIC OF
+KN00,country,"KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF"
 KN01,province,Chagang-do
 KN03,province,Hamgyong-namdo
 KN06,province,Hwanghae-namdo
@@ -1716,7 +1716,7 @@ KR00,country,KIRIBATI
 KR01,islands,Gilbert Islands
 KR02,islands,Line Islands
 KR03,islands,Phoenix Islands
-KS00,country,KOREA REPUBLIC OF
+KS00,country,"KOREA, REPUBLIC OF"
 KS01,province,Cheju-do
 KS03,province,Cholla-bukto
 KS05,province,Ch'ungch'ong-bukto
@@ -1761,17 +1761,17 @@ KZ15,oblast oblysy,Shyghys Qazaqstan
 KZ16,oblast oblysy,Soltüstik Qazaqstan
 KZ17,oblast oblysy,Zhambyl
 LA00,country,LAOS
-LA01,province khoueng,Attapu  Attopeu
-LA02,province khoueng,Champasak  Champassak
-LA03,province khoueng,Houaphan  Houa Phan
+LA01,province khoueng,Attapu (Attopeu)
+LA02,province khoueng,Champasak (Champassak)
+LA03,province khoueng,Houaphan (Houa Phan)
 LA07,province khoueng,Oudomxai
-LA13,province khoueng,Xaignabouli  Sayaboury
-LA14,province khoueng,Xiangkhoang  Xieng Khouang
-LA15,province khoueng,Khammouan  Khammouane
-LA16,province khoueng,Louangnamtha  Houa Khong
-LA17,province khoueng,Louangphabang  Luang Prabang
-LA18,province khoueng,Phôngsali  Phong Saly
-LA19,province khoueng,Salavan  Saravane
+LA13,province khoueng,Xaignabouli (Sayaboury)
+LA14,province khoueng,Xiangkhoang (Xieng Khouang)
+LA15,province khoueng,Khammouan (Khammouane)
+LA16,province khoueng,Louangnamtha (Houa Khong)
+LA17,province khoueng,Louangphabang (Luang Prabang)
+LA18,province khoueng,Phôngsali (Phong Saly)
+LA19,province khoueng,Salavan (Saravane)
 LA20,province khoueng,Savannahkhét
 LA22,province khoueng,Bokèo
 LA23,province khoueng,Bolikhamxai
@@ -1886,7 +1886,7 @@ MA06,province faritanin',Toliara
 MB00,country,MARTINIQUE
 MC00,country,MACAU
 MC01,district concelho,Ilhas
-MC02,district concelho,Macau  Macao
+MC02,district concelho,Macau (Macao)
 MD00,country,MOLDOVA
 MD51,autonomous territorial unit unitate teritorială autonomă,Găgăuzia
 MD57,county judeţul,Chişinău
@@ -1963,23 +1963,23 @@ MI07,district,Dowa
 MI08,district,Karonga
 MI09,district,Kasungu
 MI11,district,Lilongwe
-MI12,district,Mangochi  Fort Johnston
+MI12,district,Mangochi (Fort Johnston)
 MI13,district,Mchinji
 MI15,district,Mzimba
 MI16,district,Ntcheu
 MI17,district,Nkhata Bay
 MI18,district,Nkhotakota
 MI19,district,Nsanje
-MI20,district,Ntchisi  Nchisi
-MI21,district,Rumphi  Rumpi
+MI20,district,Ntchisi (Nchisi)
+MI21,district,Rumphi (Rumpi)
 MI22,district,Salima
 MI23,district,Zomba
 MI24,district,Blantyre
 MI25,district,Mwanza
 MI26,district,Balaka
 MI27,district,Likoma
-MI28,district,Machinga  Kasupe
-MI29,district,Mulanje  Mlange
+MI28,district,Machinga (Kasupe)
+MI29,district,Mulanje (Mlange)
 MI30,district,Phalombe
 MJ00,country,MONTENEGRO
 MK00,country,MACEDONIA
@@ -2148,18 +2148,18 @@ MP22,dependency,Cargados Carajos
 MP23,dependency,Rodrigues
 MQ00,country,MIDWAY ISLANDS
 MR00,country,MAURITANIA
-MR01,region region,Hodh Ech Chargui  Premiere Region
-MR02,region region,Hodh El Gharbi  Deuxieme Region
-MR03,region region,Assaba  Troisieme Region
-MR04,region region,Gorgol  Quatrieme Region
-MR05,region region,Brakna  Cinquieme Region
-MR06,region region,Trarza  Sixieme Region
-MR07,region region,Adrar  Septieme Region
-MR08,region region,Dakhlet Nouadhibou  Huitieme Region
-MR09,region region,Tagant  Neuvieme Region
-MR10,region region,Guidimaka  Dixieme Region
-MR11,region region,Tiris Zemmour  Onzieme Region
-MR12,region region,Inchiri  Douzieme Region
+MR01,region region,Hodh Ech Chargui (Premiere Region)
+MR02,region region,Hodh El Gharbi (Deuxieme Region)
+MR03,region region,Assaba (Troisieme Region)
+MR04,region region,Gorgol (Quatrieme Region)
+MR05,region region,Brakna (Cinquieme Region)
+MR06,region region,Trarza (Sixieme Region)
+MR07,region region,Adrar (Septieme Region)
+MR08,region region,Dakhlet Nouadhibou (Huitieme Region)
+MR09,region region,Tagant (Neuvieme Region)
+MR10,region region,Guidimaka (Dixieme Region)
+MR11,region region,Tiris Zemmour (Onzieme Region)
+MR12,region region,Inchiri (Douzieme Region)
 MT00,country,MALTA
 MU00,country,OMAN
 MU01,region minţaqat,Ad Dākhilīyah
@@ -2469,7 +2469,7 @@ PE24,department departamento,Tumbes
 PE25,department departamento,Ucayali
 PF00,country,PARACEL ISLANDS
 PG00,country,SPRATLY ISLANDS
-PJ00,country,ETOROFU HABOMAI KUNASHIRI AND SHIKOTAN ISLANDS
+PJ00,country,"ETOROFU, HABOMAI, KUNASHIRI AND SHIKOTAN ISLANDS"
 PK00,country,PAKISTAN
 PK01,territory,Federally Administered Tribal Areas
 PK02,province,Balochistan
@@ -2753,8 +2753,8 @@ RPE9,chartered city,Pasay
 RPF1,chartered city,Puerto Princesa
 RPF2,chartered city,Quezon City
 RPF3,chartered city,Roxas
-RPF4,chartered city,San Carlos Negros Occidental
-RPF5,chartered city,San Carlos Pangasinan
+RPF4,chartered city,"San Carlos, Negros Occidental"
+RPF5,chartered city,"San Carlos, Pangasinan"
 RPF6,chartered city,San Jose
 RPF7,chartered city,San Pablo
 RPF8,chartered city,Silay
@@ -3627,7 +3627,7 @@ UKB3,unitary authority,Bracknell Forest
 UKB4,metropolitan district,Bradford
 UKB5,London borough,Brent
 UKB6,unitary authority,Brighton and Hove
-UKB7,unitary authority,Bristol City of
+UKB7,unitary authority,"Bristol, City of"
 UKB8,London borough,Bromley
 UKB9,county,Buckinghamshire
 UKC1,metropolitan district,Bury
@@ -3671,7 +3671,7 @@ UKG2,unitary authority,Isle of Wight
 UKG3,London borough,Islington
 UKG4,London borough,Kensington and Chelsea
 UKG5,county,Kent
-UKG6,unitary authority,Kingston upon Hull City of
+UKG6,unitary authority,"Kingston upon Hull, City of"
 UKG7,London borough,Kingston upon Thames
 UKG8,metropolitan district,Kirklees
 UKG9,metropolitan district,Knowsley
@@ -3683,7 +3683,7 @@ UKH5,county,Leicestershire
 UKH6,London borough,Lewisham
 UKH7,county,Lincolnshire
 UKH8,metropolitan district,Liverpool
-UKH9,city corporation,London City of
+UKH9,city corporation,"London, City of"
 UKI1,unitary authority,Luton
 UKI2,metropolitan district,Manchester
 UKI3,unitary authority,Medway
@@ -3791,7 +3791,7 @@ UKT5,council area,Aberdeen City
 UKT6,council area,Aberdeenshire
 UKT7,council area,Angus
 UKT8,council area,Argyll and Bute
-UKT9,region,Scottish Borders The
+UKT9,region,"Scottish Borders, The"
 UKU1,council area,Clackmannanshire
 UKU2,region,Dumfries and Galloway
 UKU3,council area,Dundee City
@@ -3799,7 +3799,7 @@ UKU4,council area,East Ayrshire
 UKU5,council area,East Dunbartonshire
 UKU6,council area,East Lothian
 UKU7,council area,East Renfrewshire
-UKU8,council area,Edinburgh City of
+UKU8,council area,"Edinburgh, City of"
 UKU9,council area,Falkirk
 UKV1,region,Fife
 UKV2,council area,Glasgow City
@@ -3819,27 +3819,27 @@ UKW6,council area,Stirling
 UKW7,council area,West Dunbartonshire
 UKW8,islands area,Eilean Siar
 UKW9,council area,West Lothian
-UKX1,county sir sir y,Isle of Anglesey [English]; Ynys Môn Sir [Welsh]
+UKX1,county sir sir y,"Isle of Anglesey [English]; Ynys Môn, Sir [Welsh]"
 UKX2,county borough bwrdeistref sirol,Blaenau Gwent [English and Welsh]
 UKX3,county borough bwrdeistref sirol,Bridgend [English]; Pen-y-bont ar Ogwr [Welsh]
 UKX4,county borough bwrdeistref sirol,Caerphilly [English]; Caerffili [Welsh]
 UKX5,city and county dinas a sir,Cardiff [English]; Caerdydd [Welsh]
-UKX6,county sir sir y,Ceredigion [English]; Ceredigion Sir [Welsh]
-UKX7,county sir sir y,Carmarthenshire [English]; Gaerfyrddin Sir [Welsh]
+UKX6,county sir sir y,"Ceredigion [English]; Ceredigion, Sir [Welsh]"
+UKX7,county sir sir y,"Carmarthenshire [English]; Gaerfyrddin, Sir [Welsh]"
 UKX8,county borough bwrdeistref sirol,Conwy [English and Welsh]
-UKX9,county sir sir y,Denbighshire [English]; Ddinbych Sir [Welsh]
-UKY1,county sir sir y,Flintshire [English]; Fflint Sir y [Welsh]
+UKX9,county sir sir y,"Denbighshire [English]; Ddinbych, Sir [Welsh]"
+UKY1,county sir sir y,"Flintshire [English]; Fflint, Sir y [Welsh]"
 UKY2,unitary authority,Gwynedd
 UKY3,county borough bwrdeistref sirol,Merthyr Tydfil [English]; Merthyr Tudful [Welsh]
-UKY4,county sir sir y,Monmouthshire [English]; Fynwy Sir [Welsh]
+UKY4,county sir sir y,"Monmouthshire [English]; Fynwy, Sir [Welsh]"
 UKY5,county borough bwrdeistref sirol,Neath Port Talbot [English]; Castell-nedd Port Talbot [Welsh]
 UKY6,county borough bwrdeistref sirol,Newport [English]; Casnewydd [Welsh]
-UKY7,county sir sir y,Pembrokeshire [English]; Benfro Sir [Welsh]
+UKY7,county sir sir y,"Pembrokeshire [English]; Benfro, Sir [Welsh]"
 UKY8,unitary authority,Powys
 UKY9,county borough bwrdeistref sirol,Rhondda Cynon Taff [English]; Rhondda Cynon Taf [Welsh]
 UKZ1,city and county dinas a sir,Swansea [English]; Abertawe [Welsh]
 UKZ2,county borough bwrdeistref sirol,Torfaen [English]; Tor-faen [Welsh]
-UKZ3,county borough bwrdeistref sirol,Vale of Glamorgan The [English]; Bro Morgannwg [Welsh]
+UKZ3,county borough bwrdeistref sirol,"Vale of Glamorgan, The [English]; Bro Morgannwg [Welsh]"
 UKZ4,county borough bwrdeistref sirol,Wrexham [English]; Wrecsam [Welsh]
 UP00,country,UKRAINE
 UP01,province oblast',Cherkas'ka Oblast'
@@ -3852,8 +3852,8 @@ UP07,province oblast',Kharkivs'ka Oblast'
 UP08,province oblast',Khersons'ka Oblast'
 UP09,province oblast',Khmel'nyts'ka Oblast'
 UP10,province oblast',Kirovohrads'ka Oblast'
-UP11,autonomous republic avtonomna respublika,Krym Avtonomna Respublika
-UP12,city misto,Kyyiv Misto
+UP11,autonomous republic avtonomna respublika,"Krym, Avtonomna Respublika"
+UP12,city misto,"Kyyiv, Misto"
 UP13,province oblast',Kyyivs'ka Oblast'
 UP14,province oblast',Luhans'ka Oblast'
 UP15,province oblast',L'vivs'ka Oblast'
@@ -3861,7 +3861,7 @@ UP16,province oblast',Mykolayivs'ka Oblast'
 UP17,province oblast',Odes'ka Oblast'
 UP18,province oblast',Poltavs'ka Oblast'
 UP19,province oblast',Rivnens'ka Oblast'
-UP20,city misto,Sevastopol' Misto
+UP20,city misto,"Sevastopol', Misto"
 UP21,province oblast',Sums'ka Oblast'
 UP22,province oblast',Ternopil's'ka Oblast'
 UP23,province oblast',Vinnyts'ka Oblast'
